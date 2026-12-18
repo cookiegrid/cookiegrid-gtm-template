@@ -1,0 +1,6 @@
+homepage: "https://cookiegrid.com/"
+documentation: "https://cookiegrid.com/help/google-tag-manager-install/"
+versions:
+  # The sha of the commit that added template.tpl. Fill it in after the first push, newest version first.
+  - sha: FIRST_COMMIT_SHA
+    changeNotes: First release.
