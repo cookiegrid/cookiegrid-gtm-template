@@ -1,5 +1,5 @@
 homepage: "https://cookiegrid.com/"
 documentation: "https://cookiegrid.com/help/google-tag-manager-install/"
 versions:
-  - sha: 7d4380e846089140b96e06112e2378f2c824bf6e
+  - sha: ce554249a64b151d74d0f005ca866b2b800e1ce0
     changeNotes: First release.
