@@ -1,4 +1,4 @@
-___TERMS_OF_SERVICE___
+﻿___TERMS_OF_SERVICE___
 
 By creating or modifying this file you agree to Google Tag Manager's Community
 Template Gallery Developer Terms of Service available at
@@ -49,7 +49,7 @@ ___TEMPLATE_PARAMETERS___
         ]
       }
     ],
-    "help": "From your install script: https://cdn.cookiegrid.com/s/<b>SITEKEY</b>.js. In CookieGrid, open your website, then Overview, Install script.",
+    "help": "From your install script: https://cdn.cookiegrid.com/s/\u003cb\u003eSITEKEY\u003c/b\u003e.js. In CookieGrid, open your website, then Overview, Install script.",
     "alwaysInSummary": true
   },
   {
@@ -318,7 +318,6 @@ if (open && stored && stored.length) {
 // 4. The banner. It sends each choice as a consent update and leaves the defaults above alone.
 setInWindow('cookiegridGtm', true, true);
 injectScript(CDN + '/s/' + encodeUriComponent(data.siteKey) + '.js', data.gtmOnSuccess, data.gtmOnFailure, 'cookiegrid');
-
 
 
 ___WEB_PERMISSIONS___
@@ -720,24 +719,6 @@ ___WEB_PERMISSIONS___
       "isEditedByUser": true
     },
     "isRequired": true
-  },
-  {
-    "instance": {
-      "key": {
-        "publicId": "logging",
-        "versionId": "1"
-      },
-      "param": [
-        {
-          "key": "environments",
-          "value": {
-            "type": 1,
-            "string": "debug"
-          }
-        }
-      ]
-    },
-    "isRequired": true
   }
 ]
 
@@ -750,3 +731,5 @@ scenarios: []
 ___NOTES___
 
 CookieGrid CMP template, version of 18 Dec 2026 (a saved choice with services turned off). https://cookiegrid.com/help/google-tag-manager-install/
+
+
